@@ -1,0 +1,1346 @@
+[
+    {
+        "id": 1,
+        "category": "HTML",
+        "question": "What does HTML stand for?",
+        "options": [
+            "Hyper Tabular Markup Language",
+            "Hyper Text Markup Language",
+            "Hyper Text Media Language",
+            "High Text Markup Language"
+        ],
+        "answer": "Hyper Text Markup Language",
+        "explanation": "The correct answer is Hyper Text Markup Language.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 2,
+        "category": "HTML",
+        "question": "Which attribute is used to provide an absolute URL for a link?",
+        "options": [
+            "url",
+            "src",
+            "link",
+            "href"
+        ],
+        "answer": "href",
+        "explanation": "The correct answer is href.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 3,
+        "category": "HTML",
+        "question": "Which HTML element is used for the largest heading?",
+        "options": [
+            "<h1>",
+            "<header>",
+            "<h6>",
+            "<head>"
+        ],
+        "answer": "<h1>",
+        "explanation": "The correct answer is <h1>.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 4,
+        "category": "HTML",
+        "question": "What is the correct HTML element for inserting a line break?",
+        "options": [
+            "<break>",
+            "<br>",
+            "<newline>",
+            "<lb>"
+        ],
+        "answer": "<br>",
+        "explanation": "The correct answer is <br>.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 5,
+        "category": "HTML",
+        "question": "Which character is used to indicate an end tag?",
+        "options": [
+            "<",
+            "*",
+            "^",
+            "/"
+        ],
+        "answer": "/",
+        "explanation": "The correct answer is /.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 6,
+        "category": "HTML",
+        "question": "How can you make a numbered list?",
+        "options": [
+            "<dl>",
+            "<ul>",
+            "<list>",
+            "<ol>"
+        ],
+        "answer": "<ol>",
+        "explanation": "The correct answer is <ol>.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 7,
+        "category": "HTML",
+        "question": "What is the correct HTML for making a checkbox?",
+        "options": [
+            "<checkbox>",
+            "<check>",
+            "<input type=\"checkbox\">",
+            "<input type=\"check\">"
+        ],
+        "answer": "<input type=\"checkbox\">",
+        "explanation": "The correct answer is <input type=\"checkbox\">.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 8,
+        "category": "HTML",
+        "question": "Which HTML element is used to specify a footer for a document or section?",
+        "options": [
+            "<section-footer>",
+            "<div>",
+            "<bottom>",
+            "<footer>"
+        ],
+        "answer": "<footer>",
+        "explanation": "The correct answer is <footer>.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 9,
+        "category": "HTML",
+        "question": "In HTML, which attribute is used to specify that an input field must be filled out?",
+        "options": [
+            "required",
+            "placeholder",
+            "validate",
+            "form-required"
+        ],
+        "answer": "required",
+        "explanation": "The correct answer is required.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 10,
+        "category": "HTML",
+        "question": "What does the <canvas> element do?",
+        "options": [
+            "Used to draw graphics via scripting",
+            "Used to display clickable images",
+            "Used to create draggable elements",
+            "Used to store data"
+        ],
+        "answer": "Used to draw graphics via scripting",
+        "explanation": "The correct answer is Used to draw graphics via scripting.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 11,
+        "category": "HTML",
+        "question": "Which HTML5 element is used to specify independent, self-contained content?",
+        "options": [
+            "<section>",
+            "<article>",
+            "<aside>",
+            "<div>"
+        ],
+        "answer": "<article>",
+        "explanation": "The correct answer is <article>.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 12,
+        "category": "HTML",
+        "question": "What does SVG stand for?",
+        "options": [
+            "Simple Video Graphics",
+            "Scalable Visual Graphics",
+            "Standard Visual Graphics",
+            "Scalable Vector Graphics"
+        ],
+        "answer": "Scalable Vector Graphics",
+        "explanation": "The correct answer is Scalable Vector Graphics.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 13,
+        "category": "CSS",
+        "question": "What does CSS stand for?",
+        "options": [
+            "Cascading Style Sheets",
+            "Colorful Style Sheets",
+            "Computer Style Sheets",
+            "Creative Style Sheets"
+        ],
+        "answer": "Cascading Style Sheets",
+        "explanation": "The correct answer is Cascading Style Sheets.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 14,
+        "category": "CSS",
+        "question": "Which HTML attribute is used to define inline styles?",
+        "options": [
+            "font",
+            "style",
+            "class",
+            "styles"
+        ],
+        "answer": "style",
+        "explanation": "The correct answer is style.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 15,
+        "category": "CSS",
+        "question": "Which property is used to change the background color?",
+        "options": [
+            "bgcolor",
+            "color",
+            "shade",
+            "background-color"
+        ],
+        "answer": "background-color",
+        "explanation": "The correct answer is background-color.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 16,
+        "category": "CSS",
+        "question": "How do you add a background color for all <h1> elements?",
+        "options": [
+            "h1 {background-color:#FFFFFF;}",
+            "h1.all {background-color:#FFFFFF;}",
+            "h1 {bg-color:#FFFFFF;}",
+            "all.h1 {background-color:#FFFFFF;}"
+        ],
+        "answer": "h1 {background-color:#FFFFFF;}",
+        "explanation": "The correct answer is h1 {background-color:#FFFFFF;}.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 17,
+        "category": "CSS",
+        "question": "Which CSS property controls the text size?",
+        "options": [
+            "font-style",
+            "font-size",
+            "text-style",
+            "text-size"
+        ],
+        "answer": "font-size",
+        "explanation": "The correct answer is font-size.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 18,
+        "category": "CSS",
+        "question": "What is the correct CSS syntax for making all the <p> elements bold?",
+        "options": [
+            "p {font-style:bold;}",
+            "p {font-weight:bold;}",
+            "p {text-size:bold;}",
+            "<p style=\"text-size:bold;\">"
+        ],
+        "answer": "p {font-weight:bold;}",
+        "explanation": "The correct answer is p {font-weight:bold;}.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 19,
+        "category": "CSS",
+        "question": "How do you display hyperlinks without an underline?",
+        "options": [
+            "a {text-decoration:none;}",
+            "a {text-decoration:no-underline;}",
+            "a {underline:none;}",
+            "a {text-style:no-underline;}"
+        ],
+        "answer": "a {text-decoration:none;}",
+        "explanation": "The correct answer is a {text-decoration:none;}.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 20,
+        "category": "CSS",
+        "question": "How do you make each word in a text start with a capital letter?",
+        "options": [
+            "font-transform:capitalize",
+            "transform:capitalize",
+            "text-transform:capitalize",
+            "text-style:capitalize"
+        ],
+        "answer": "text-transform:capitalize",
+        "explanation": "The correct answer is text-transform:capitalize.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 21,
+        "category": "CSS",
+        "question": "Which property is used to change the left margin of an element?",
+        "options": [
+            "indent",
+            "margin-left",
+            "padding-left",
+            "spacing-left"
+        ],
+        "answer": "margin-left",
+        "explanation": "The correct answer is margin-left.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 22,
+        "category": "CSS",
+        "question": "When using the padding property; are you allowed to use negative values?",
+        "options": [
+            "Yes",
+            "No",
+            "Only for Top",
+            "Only for Bottom"
+        ],
+        "answer": "No",
+        "explanation": "The correct answer is No.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 23,
+        "category": "CSS",
+        "question": "How do you make a list that lists its items with squares?",
+        "options": [
+            "list-type: square",
+            "list-style-type: square",
+            "list-style-type: check",
+            "type: square"
+        ],
+        "answer": "list-style-type: square",
+        "explanation": "The correct answer is list-style-type: square.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 24,
+        "category": "JavaScript",
+        "question": "Inside which HTML element do we put the JavaScript?",
+        "options": [
+            "<scripting>",
+            "<script>",
+            "<js>",
+            "<javascript>"
+        ],
+        "answer": "<script>",
+        "explanation": "The correct answer is <script>.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 25,
+        "category": "JavaScript",
+        "question": "How do you write 'Hello World' in an alert box?",
+        "options": [
+            "msgBox('Hello World');",
+            "alert('Hello World');",
+            "prompt('Hello World');",
+            "msg('Hello World');"
+        ],
+        "answer": "alert('Hello World');",
+        "explanation": "The correct answer is alert('Hello World');.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 26,
+        "category": "JavaScript",
+        "question": "How do you create a function in JavaScript?",
+        "options": [
+            "function myFunction()",
+            "def myFunction()",
+            "function = myFunction()",
+            "function:myFunction()"
+        ],
+        "answer": "function myFunction()",
+        "explanation": "The correct answer is function myFunction().",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 27,
+        "category": "JavaScript",
+        "question": "How to write an IF statement in JavaScript?",
+        "options": [
+            "if i = 5 then",
+            "if i = 5",
+            "if (i == 5)",
+            "if i == 5"
+        ],
+        "answer": "if (i == 5)",
+        "explanation": "The correct answer is if (i == 5).",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 28,
+        "category": "JavaScript",
+        "question": "How does a FOR loop start?",
+        "options": [
+            "for i = 1 to 5",
+            "for (i = 0; i <= 5)",
+            "for (i = 0; i <= 5; i++)",
+            "for (i <= 5; i++)"
+        ],
+        "answer": "for (i = 0; i <= 5; i++)",
+        "explanation": "The correct answer is for (i = 0; i <= 5; i++).",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 29,
+        "category": "JavaScript",
+        "question": "How can you add a comment in a JavaScript?",
+        "options": [
+            "'This is a comment",
+            "*This is a comment",
+            "//This is a comment",
+            "<!--This is a comment-->"
+        ],
+        "answer": "//This is a comment",
+        "explanation": "The correct answer is //This is a comment.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 30,
+        "category": "JavaScript",
+        "question": "What is the correct way to write a JavaScript array?",
+        "options": [
+            "var colors = (1:'red', 2:'green', 3:'blue')",
+            "var colors = 1 = ('red'), 2 = ('green'), 3 = ('blue')",
+            "var colors = ['red', 'green', 'blue']",
+            "var colors = 'red', 'green', 'blue'"
+        ],
+        "answer": "var colors = ['red', 'green', 'blue']",
+        "explanation": "The correct answer is var colors = ['red', 'green', 'blue'].",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 31,
+        "category": "JavaScript",
+        "question": "How do you round the number 7.25, to the nearest integer?",
+        "options": [
+            "Math.rnd(7.25)",
+            "rnd(7.25)",
+            "round(7.25)",
+            "Math.round(7.25)"
+        ],
+        "answer": "Math.round(7.25)",
+        "explanation": "The correct answer is Math.round(7.25).",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 32,
+        "category": "JavaScript",
+        "question": "Which event occurs when the user clicks on an HTML element?",
+        "options": [
+            "onmouseover",
+            "onmouseclick",
+            "onchange",
+            "onclick"
+        ],
+        "answer": "onclick",
+        "explanation": "The correct answer is onclick.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 33,
+        "category": "JavaScript",
+        "question": "How do you declare a JavaScript variable?",
+        "options": [
+            "v carName;",
+            "declare carName;",
+            "var carName;",
+            "variable carName;"
+        ],
+        "answer": "var carName;",
+        "explanation": "The correct answer is var carName;.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 34,
+        "category": "JavaScript",
+        "question": "Which operator is used to assign a value to a variable?",
+        "options": [
+            "-",
+            "=",
+            "*",
+            "x"
+        ],
+        "answer": "=",
+        "explanation": "The correct answer is =.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 35,
+        "category": "JavaScript",
+        "question": "What will the following code return: Boolean(10 > 9)",
+        "options": [
+            "NaN",
+            "undefined",
+            "true",
+            "false"
+        ],
+        "answer": "true",
+        "explanation": "The correct answer is true.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 36,
+        "category": "JavaScript",
+        "question": "Is JavaScript case-sensitive?",
+        "options": [
+            "Depends on the browser",
+            "No",
+            "Yes",
+            "Only for variables"
+        ],
+        "answer": "Yes",
+        "explanation": "The correct answer is Yes.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 37,
+        "category": "Python",
+        "question": "What is the correct file extension for Python files?",
+        "options": [
+            ".py",
+            ".pt",
+            ".pyth",
+            ".pyt"
+        ],
+        "answer": ".py",
+        "explanation": "The correct answer is .py.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 38,
+        "category": "Python",
+        "question": "How do you create a variable with the numeric value 5?",
+        "options": [
+            "x = int(5)",
+            "x = 5",
+            "Both of the above",
+            "None of the above"
+        ],
+        "answer": "x = 5",
+        "explanation": "The correct answer is x = 5.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 39,
+        "category": "Python",
+        "question": "What is the correct syntax to output 'Hello World' in Python?",
+        "options": [
+            "p('Hello World')",
+            "echo('Hello World')",
+            "print('Hello World')",
+            "printf('Hello World')"
+        ],
+        "answer": "print('Hello World')",
+        "explanation": "The correct answer is print('Hello World').",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 40,
+        "category": "Python",
+        "question": "How do you start a while loop in Python?",
+        "options": [
+            "while x > 5:",
+            "while x > 5 then:",
+            "while x > 5",
+            "while (x > 5)"
+        ],
+        "answer": "while x > 5:",
+        "explanation": "The correct answer is while x > 5:.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 41,
+        "category": "Python",
+        "question": "How do you start a for loop in Python?",
+        "options": [
+            "for each x in y:",
+            "for x > y:",
+            "for x in y",
+            "for x in y:"
+        ],
+        "answer": "for x in y:",
+        "explanation": "The correct answer is for x in y:.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 42,
+        "category": "Python",
+        "question": "Which method can be used to remove any whitespace from both the beginning and the end of a string?",
+        "options": [
+            "len()",
+            "trim()",
+            "strip()",
+            "ptrim()"
+        ],
+        "answer": "strip()",
+        "explanation": "The correct answer is strip().",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 43,
+        "category": "Python",
+        "question": "Which method can be used to return a string in upper case case?",
+        "options": [
+            "toUpperCase()",
+            "uppercase()",
+            "upper()",
+            "u()"
+        ],
+        "answer": "upper()",
+        "explanation": "The correct answer is upper().",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 44,
+        "category": "Python",
+        "question": "Which method can be used to replace parts of a string?",
+        "options": [
+            "repl()",
+            "replace()",
+            "switch()",
+            "replaceString()"
+        ],
+        "answer": "replace()",
+        "explanation": "The correct answer is replace().",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 45,
+        "category": "Python",
+        "question": "Which operator is used to multiply numbers?",
+        "options": [
+            "#",
+            "*",
+            "x",
+            "%"
+        ],
+        "answer": "*",
+        "explanation": "The correct answer is *.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 46,
+        "category": "Python",
+        "question": "Which operator can be used to compare two values?",
+        "options": [
+            "><",
+            "=",
+            "<>",
+            "=="
+        ],
+        "answer": "==",
+        "explanation": "The correct answer is ==.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 47,
+        "category": "Statistics",
+        "question": "What is the middle value in a sorted list of numbers?",
+        "options": [
+            "Mean",
+            "Median",
+            "Range",
+            "Mode"
+        ],
+        "answer": "Median",
+        "explanation": "The correct answer is Median.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 48,
+        "category": "Statistics",
+        "question": "What is the average of a set of numbers?",
+        "options": [
+            "Mode",
+            "Median",
+            "Mean",
+            "Standard Deviation"
+        ],
+        "answer": "Mean",
+        "explanation": "The correct answer is Mean.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 49,
+        "category": "Statistics",
+        "question": "What is the value that appears most frequently in a data set?",
+        "options": [
+            "Mode",
+            "Variance",
+            "Median",
+            "Mean"
+        ],
+        "answer": "Mode",
+        "explanation": "The correct answer is Mode.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 50,
+        "category": "Statistics",
+        "question": "What is the square root of Variance?",
+        "options": [
+            "Correlation",
+            "Range",
+            "Interquartile Range",
+            "Standard Deviation"
+        ],
+        "answer": "Standard Deviation",
+        "explanation": "The correct answer is Standard Deviation.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 51,
+        "category": "Statistics",
+        "question": "A correlation coefficient of -1 indicates:",
+        "options": [
+            "Weak relationship",
+            "Perfect negative linear relationship",
+            "Perfect positive relationship",
+            "No relationship"
+        ],
+        "answer": "Perfect negative linear relationship",
+        "explanation": "The correct answer is Perfect negative linear relationship.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 52,
+        "category": "Statistics",
+        "question": "Which distribution is often called the 'Bell Curve'?",
+        "options": [
+            "Normal Distribution",
+            "Poisson Distribution",
+            "Exponential Distribution",
+            "Binomial Distribution"
+        ],
+        "answer": "Normal Distribution",
+        "explanation": "The correct answer is Normal Distribution.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 53,
+        "category": "Statistics",
+        "question": "What is a Type I error?",
+        "options": [
+            "Rejecting a true null hypothesis",
+            "Failing to reject a false null hypothesis",
+            "Calculation error",
+            "Sample size too small"
+        ],
+        "answer": "Rejecting a true null hypothesis",
+        "explanation": "The correct answer is Rejecting a true null hypothesis.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 54,
+        "category": "Algebra",
+        "question": "Solve for x: 2x + 5 = 15",
+        "options": [
+            "2",
+            "5",
+            "7.5",
+            "10"
+        ],
+        "answer": "5",
+        "explanation": "The correct answer is 5.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 55,
+        "category": "Algebra",
+        "question": "What is the value of 5^2?",
+        "options": [
+            "25",
+            "50",
+            "10",
+            "20"
+        ],
+        "answer": "25",
+        "explanation": "The correct answer is 25.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 56,
+        "category": "Algebra",
+        "question": "Simplify: (x + 2)(x - 2)",
+        "options": [
+            "x^2 + 4",
+            "x^2 + 4x + 4",
+            "x^2 - 4x + 4",
+            "x^2 - 4"
+        ],
+        "answer": "x^2 - 4",
+        "explanation": "The correct answer is x^2 - 4.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 57,
+        "category": "Algebra",
+        "question": "What is the slope-intercept form of a linear equation?",
+        "options": [
+            "x/a + y/b = 1",
+            "y = mx + b",
+            "y - y1 = m(x - x1)",
+            "ax + by = c"
+        ],
+        "answer": "y = mx + b",
+        "explanation": "The correct answer is y = mx + b.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 58,
+        "category": "Algebra",
+        "question": "What is the discriminant of the quadratic formula ax^2 + bx + c = 0?",
+        "options": [
+            "4ac - b^2",
+            "b^2 - 4ac",
+            "b^2 + 4ac",
+            "sqrt(b^2 - 4ac)"
+        ],
+        "answer": "b^2 - 4ac",
+        "explanation": "The correct answer is b^2 - 4ac.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 59,
+        "category": "Profits",
+        "question": "Gross Profit is calculated as:",
+        "options": [
+            "Total Assets - Liabilities",
+            "Revenue - Cost of Goods Sold",
+            "Net Income + Taxes",
+            "Revenue - Expenses"
+        ],
+        "answer": "Revenue - Cost of Goods Sold",
+        "explanation": "The correct answer is Revenue - Cost of Goods Sold.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 60,
+        "category": "Profits",
+        "question": "What is Net Profit?",
+        "options": [
+            "Operating Income minus Interest",
+            "Gross Profit minus Tax",
+            "Revenue minus COGS",
+            "Total Revenue minus Total Expenses"
+        ],
+        "answer": "Total Revenue minus Total Expenses",
+        "explanation": "The correct answer is Total Revenue minus Total Expenses.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 61,
+        "category": "Profits",
+        "question": "The break-even point occurs when:",
+        "options": [
+            "Profit is maximized",
+            "Variable costs are zero",
+            "Total Revenue equals Total Costs",
+            "Fixed costs are zero"
+        ],
+        "answer": "Total Revenue equals Total Costs",
+        "explanation": "The correct answer is Total Revenue equals Total Costs.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 62,
+        "category": "Fun Quiz",
+        "question": "Which planet is known as the Red Planet?",
+        "options": [
+            "Jupiter",
+            "Venus",
+            "Mars",
+            "Saturn"
+        ],
+        "answer": "Mars",
+        "explanation": "The correct answer is Mars.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 63,
+        "category": "Fun Quiz",
+        "question": "What is the capital of France?",
+        "options": [
+            "Berlin",
+            "Paris",
+            "London",
+            "Rome"
+        ],
+        "answer": "Paris",
+        "explanation": "The correct answer is Paris.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 64,
+        "category": "Fun Quiz",
+        "question": "Who painted the Mona Lisa?",
+        "options": [
+            "Claude Monet",
+            "Vincent van Gogh",
+            "Leonardo da Vinci",
+            "Pablo Picasso"
+        ],
+        "answer": "Leonardo da Vinci",
+        "explanation": "The correct answer is Leonardo da Vinci.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 65,
+        "category": "Fun Quiz",
+        "question": "What is the largest ocean on Earth?",
+        "options": [
+            "Indian Ocean",
+            "Atlantic Ocean",
+            "Pacific Ocean",
+            "Arctic Ocean"
+        ],
+        "answer": "Pacific Ocean",
+        "explanation": "The correct answer is Pacific Ocean.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 66,
+        "category": "Fun Quiz",
+        "question": "How many continents are there?",
+        "options": [
+            "8",
+            "6",
+            "7",
+            "5"
+        ],
+        "answer": "7",
+        "explanation": "The correct answer is 7.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 67,
+        "category": "SQL",
+        "question": "Basic question about SQL",
+        "options": [
+            "Wrong 2",
+            "Wrong 3",
+            "Wrong 1",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 68,
+        "category": "SQL",
+        "question": "Intermediate question about SQL",
+        "options": [
+            "Wrong 1",
+            "Wrong 3",
+            "Wrong 2",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 69,
+        "category": "SQL",
+        "question": "Advanced question about SQL",
+        "options": [
+            "Wrong 3",
+            "Correct Answer",
+            "Wrong 2",
+            "Wrong 1"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 70,
+        "category": "Java",
+        "question": "Basic question about Java",
+        "options": [
+            "Wrong 1",
+            "Correct Answer",
+            "Wrong 2",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 71,
+        "category": "Java",
+        "question": "Intermediate question about Java",
+        "options": [
+            "Correct Answer",
+            "Wrong 2",
+            "Wrong 1",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 72,
+        "category": "Java",
+        "question": "Advanced question about Java",
+        "options": [
+            "Wrong 2",
+            "Correct Answer",
+            "Wrong 1",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 73,
+        "category": "Probability",
+        "question": "Basic question about Probability",
+        "options": [
+            "Wrong 3",
+            "Wrong 1",
+            "Correct Answer",
+            "Wrong 2"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 74,
+        "category": "Probability",
+        "question": "Intermediate question about Probability",
+        "options": [
+            "Wrong 1",
+            "Wrong 2",
+            "Wrong 3",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 75,
+        "category": "Probability",
+        "question": "Advanced question about Probability",
+        "options": [
+            "Wrong 3",
+            "Wrong 2",
+            "Wrong 1",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 76,
+        "category": "Logical Reasoning",
+        "question": "Basic question about Logical Reasoning",
+        "options": [
+            "Correct Answer",
+            "Wrong 2",
+            "Wrong 3",
+            "Wrong 1"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 77,
+        "category": "Logical Reasoning",
+        "question": "Intermediate question about Logical Reasoning",
+        "options": [
+            "Wrong 2",
+            "Wrong 1",
+            "Wrong 3",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 78,
+        "category": "Logical Reasoning",
+        "question": "Advanced question about Logical Reasoning",
+        "options": [
+            "Wrong 1",
+            "Correct Answer",
+            "Wrong 3",
+            "Wrong 2"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 79,
+        "category": "Calculus",
+        "question": "Basic question about Calculus",
+        "options": [
+            "Correct Answer",
+            "Wrong 2",
+            "Wrong 3",
+            "Wrong 1"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 80,
+        "category": "Calculus",
+        "question": "Intermediate question about Calculus",
+        "options": [
+            "Wrong 2",
+            "Correct Answer",
+            "Wrong 3",
+            "Wrong 1"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 81,
+        "category": "Calculus",
+        "question": "Advanced question about Calculus",
+        "options": [
+            "Correct Answer",
+            "Wrong 1",
+            "Wrong 3",
+            "Wrong 2"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 82,
+        "category": "Geometry",
+        "question": "Basic question about Geometry",
+        "options": [
+            "Wrong 2",
+            "Correct Answer",
+            "Wrong 1",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 83,
+        "category": "Geometry",
+        "question": "Intermediate question about Geometry",
+        "options": [
+            "Wrong 1",
+            "Wrong 2",
+            "Correct Answer",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 84,
+        "category": "Geometry",
+        "question": "Advanced question about Geometry",
+        "options": [
+            "Wrong 2",
+            "Wrong 1",
+            "Wrong 3",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 85,
+        "category": "Assets",
+        "question": "Basic question about Assets",
+        "options": [
+            "Wrong 3",
+            "Wrong 2",
+            "Wrong 1",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 86,
+        "category": "Assets",
+        "question": "Intermediate question about Assets",
+        "options": [
+            "Wrong 1",
+            "Wrong 3",
+            "Wrong 2",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 87,
+        "category": "Assets",
+        "question": "Advanced question about Assets",
+        "options": [
+            "Wrong 3",
+            "Wrong 2",
+            "Wrong 1",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 88,
+        "category": "Marketing",
+        "question": "Basic question about Marketing",
+        "options": [
+            "Wrong 3",
+            "Wrong 1",
+            "Correct Answer",
+            "Wrong 2"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 89,
+        "category": "Marketing",
+        "question": "Intermediate question about Marketing",
+        "options": [
+            "Correct Answer",
+            "Wrong 2",
+            "Wrong 1",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 90,
+        "category": "Marketing",
+        "question": "Advanced question about Marketing",
+        "options": [
+            "Wrong 1",
+            "Wrong 2",
+            "Wrong 3",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 91,
+        "category": "Economics",
+        "question": "Basic question about Economics",
+        "options": [
+            "Correct Answer",
+            "Wrong 1",
+            "Wrong 2",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 92,
+        "category": "Economics",
+        "question": "Intermediate question about Economics",
+        "options": [
+            "Correct Answer",
+            "Wrong 2",
+            "Wrong 3",
+            "Wrong 1"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 93,
+        "category": "Economics",
+        "question": "Advanced question about Economics",
+        "options": [
+            "Wrong 2",
+            "Wrong 3",
+            "Correct Answer",
+            "Wrong 1"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 94,
+        "category": "Management",
+        "question": "Basic question about Management",
+        "options": [
+            "Correct Answer",
+            "Wrong 1",
+            "Wrong 2",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 95,
+        "category": "Management",
+        "question": "Intermediate question about Management",
+        "options": [
+            "Wrong 3",
+            "Wrong 2",
+            "Wrong 1",
+            "Correct Answer"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 96,
+        "category": "Management",
+        "question": "Advanced question about Management",
+        "options": [
+            "Wrong 2",
+            "Correct Answer",
+            "Wrong 1",
+            "Wrong 3"
+        ],
+        "answer": "Correct Answer",
+        "explanation": "The correct answer is Correct Answer.",
+        "difficulty": "Hard"
+    }
+]
